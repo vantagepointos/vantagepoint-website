@@ -81,6 +81,11 @@ export function SiteFooter() {
                 Terms of Service
               </Link>
             </li>
+            <li>
+              <Link href="/master-terms" className={linkClass}>
+                Master Terms
+              </Link>
+            </li>
             {cookieConsentEnabled() ? (
               <li>
                 <CookieSettingsLink className={`${linkClass} text-left`} />
