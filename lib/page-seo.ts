@@ -56,4 +56,9 @@ export const PAGE_SEO = {
     description:
       "Thank you for reserving a Legacy seat with VantagePoint OS. Here is what happens next.",
   },
+  masterTerms: {
+    title: "Software as a Service Master Terms and Conditions",
+    description:
+      "Software as a Service Master Terms and Conditions governing access to VantagePoint OS between VantagePoint OS, LLC and its customers.",
+  },
 } as const;

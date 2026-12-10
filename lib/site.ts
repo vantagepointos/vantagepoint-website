@@ -55,6 +55,7 @@ export const PUBLIC_SITEMAP_PATHS = [
   "/waitlist",
   "/privacy-policy",
   "/terms-of-service",
+  "/master-terms",
 ] as const;
 
 /** Third pillar named in the home hero and the default meta description. */
